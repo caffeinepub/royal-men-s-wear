@@ -1,0 +1,192 @@
+{
+  "schemaVersion": "1.0.0",
+  "projectStateVersion": 7,
+  "summary": "Food delivery website — a modern, responsive web page for food delivery service.",
+  "architectural_notes": [],
+  "known_issues": [],
+  "isFixRequest": false,
+  "existing_features": [
+    {
+      "id": "feature-apply-a-luxury-black-white-and-gold-color-theme-consistently-across-all-pages-with-premium-typography-clean-spacing-smooth-css-transitions-and-hover-effects-the-layout-must-be-fully-responsive-for-mobile-tablet-and-desktop-using-flexbox-grid",
+      "title": "Apply a luxury Black, White, and Gold color theme consistently across all pages with premium typography, clean spacing, smooth CSS transitions, and hover effects. The layout must be fully responsive for mobile, tablet, and desktop using Flexbox/Grid.",
+      "reqIds": [
+        "REQ-1"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-a-sticky-navbar-with-the-brand-name-royal-men-s-wear-navigation-links-home-shop-about-contact-cart-a-search-bar-a-dynamic-cart-counter-badge-and-login-signup-trigger-buttons-smooth-scrolling-must-be-enabled-site-wide",
+      "title": "Implement a sticky navbar with the brand name 'Royal Men's Wear', navigation links (Home, Shop, About, Contact, Cart), a search bar, a dynamic cart counter badge, and Login/Signup trigger buttons. Smooth scrolling must be enabled site-wide.",
+      "reqIds": [
+        "REQ-2"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-the-home-page-with-1-a-full-width-hero-section-with-a-banner-image-tagline-and-cta-button-2-a-featured-products-section-showcasing-selected-items-with-discount-badges-where-applicable-3-a-category-section-displaying-age-group-categories-teen-adult-senior-4-a-customer-reviews-testimonials-section",
+      "title": "Build the Home Page with: (1) a full-width hero section with a banner image, tagline, and CTA button; (2) a featured products section showcasing selected items with discount badges where applicable; (3) a category section displaying age-group categories (Teen, Adult, Senior); (4) a customer reviews/testimonials section.",
+      "reqIds": [
+        "REQ-3"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-the-shop-page-with-a-product-grid-and-a-live-filter-sort-sidebar-allowing-filtering-by-age-group-teen-adult-senior-price-range-clothing-size-xs-xxl-and-category-shirts-trousers-jackets-etc-filtered-results-must-update-without-a-page-reload",
+      "title": "Build the Shop Page with a product grid and a live filter/sort sidebar allowing filtering by age group (Teen, Adult, Senior), price range, clothing size (XS–XXL), and category (Shirts, Trousers, Jackets, etc.). Filtered results must update without a page reload.",
+      "reqIds": [
+        "REQ-4"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-the-product-details-page-showing-a-multi-image-gallery-with-thumbnail-navigation-product-name-description-price-and-original-price-if-discounted-a-size-selector-a-quantity-input-and-an-add-to-cart-button-that-updates-the-cart-counter-and-persists-data-to-localstorage",
+      "title": "Build the Product Details Page showing: a multi-image gallery with thumbnail navigation, product name, description, price (and original price if discounted), a size selector, a quantity input, and an 'Add to Cart' button that updates the cart counter and persists data to localStorage.",
+      "reqIds": [
+        "REQ-5"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-the-cart-page-that-lists-all-cart-items-image-name-size-unit-price-allows-quantity-increment-decrement-removal-per-item-and-displays-a-real-time-order-summary-with-subtotal-any-discounts-and-total-price-cart-state-must-be-read-from-and-written-to-localstorage",
+      "title": "Build the Cart Page that lists all cart items (image, name, size, unit price), allows quantity increment/decrement/removal per item, and displays a real-time order summary with subtotal, any discounts, and total price. Cart state must be read from and written to localStorage.",
+      "reqIds": [
+        "REQ-6"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-the-about-us-page-describing-the-royal-men-s-wear-brand-story-mission-values-and-a-team-highlights-section",
+      "title": "Build the About Us Page describing the Royal Men's Wear brand story, mission, values, and a team/highlights section.",
+      "reqIds": [
+        "REQ-7"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-the-contact-page-with-a-contact-form-containing-name-email-subject-and-message-fields-implement-client-side-validation-all-fields-required-valid-email-format-enforced-and-a-success-error-feedback-message-shown-on-submission",
+      "title": "Build the Contact Page with a contact form containing Name, Email, Subject, and Message fields. Implement client-side validation: all fields required, valid email format enforced, and a success/error feedback message shown on submission.",
+      "reqIds": [
+        "REQ-8"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-login-and-signup-modal-forms-ui-only-no-backend-authentication-each-modal-contains-appropriate-fields-email-password-for-login-name-email-password-confirm-password-for-signup-client-side-validation-and-a-toggle-to-switch-between-the-two-modals",
+      "title": "Implement Login and Signup modal forms (UI only, no backend authentication). Each modal contains appropriate fields (email/password for Login; name/email/password/confirm password for Signup), client-side validation, and a toggle to switch between the two modals.",
+      "reqIds": [
+        "REQ-9"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-site-footer-with-the-royal-men-s-wear-logo-name-navigation-links-social-media-icons-instagram-facebook-twitter-youtube-and-a-brief-tagline",
+      "title": "Add a site footer with the Royal Men's Wear logo/name, navigation links, social media icons (Instagram, Facebook, Twitter, YouTube), and a brief tagline.",
+      "reqIds": [
+        "REQ-10"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-replace-the-existing-royal-men-s-wear-application-with-a-completely-new-food-delivery-web-page-remove-all-existing-men-s-wear-branding-product-data-and-clothing-specific-logic-establish-a-fresh-design-theme-suited-for-a-food-delivery-service-warm-appetizing-colors-e-g-deep-reds-oranges-creamy-whites-modern-sans-serif-typography-smooth-css-transitions-and-fully-responsive-layout-for-mobile-tablet-and-desktop",
+      "title": "Replace the existing Royal Men's Wear application with a completely new food delivery web page. Remove all existing men's wear branding, product data, and clothing-specific logic. Establish a fresh design theme suited for a food delivery service — warm, appetizing colors (e.g., deep reds, oranges, creamy whites), modern sans-serif typography, smooth CSS transitions, and fully responsive layout for mobile, tablet, and desktop.",
+      "reqIds": [
+        "REQ-11"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-a-sticky-navbar-with-the-brand-name-quickbite-navigation-links-home-menu-about-contact-cart-a-search-bar-for-searching-food-items-a-dynamic-cart-counter-badge-and-login-signup-trigger-buttons",
+      "title": "Implement a sticky navbar with the brand name 'QuickBite', navigation links (Home, Menu, About, Contact, Cart), a search bar for searching food items, a dynamic cart counter badge, and Login/Signup trigger buttons.",
+      "reqIds": [
+        "REQ-12"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-the-home-page-with-1-a-full-width-hero-section-with-a-food-banner-image-tagline-like-delicious-food-delivered-fast-and-a-order-now-cta-button-2-a-featured-dishes-section-showcasing-popular-food-items-3-a-cuisine-category-section-e-g-pizza-burgers-sushi-pasta-desserts-4-a-how-it-works-section-with-3-steps-browse-menu-place-order-fast-delivery-5-a-customer-reviews-testimonials-section",
+      "title": "Build the Home Page with: (1) a full-width hero section with a food banner image, tagline like 'Delicious Food, Delivered Fast', and a 'Order Now' CTA button; (2) a featured dishes section showcasing popular food items; (3) a cuisine category section (e.g., Pizza, Burgers, Sushi, Pasta, Desserts); (4) a 'How It Works' section with 3 steps (Browse Menu, Place Order, Fast Delivery); (5) a customer reviews/testimonials section.",
+      "reqIds": [
+        "REQ-13"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-the-menu-page-with-a-food-item-grid-and-a-live-filter-sort-sidebar-allowing-filtering-by-cuisine-type-pizza-burgers-sushi-pasta-desserts-etc-price-range-dietary-preference-veg-non-veg-vegan-and-sorting-by-popularity-or-price-filtered-results-must-update-without-a-page-reload-each-food-card-shows-an-image-name-description-price-and-an-add-to-cart-button",
+      "title": "Build the Menu Page with a food item grid and a live filter/sort sidebar allowing filtering by cuisine type (Pizza, Burgers, Sushi, Pasta, Desserts, etc.), price range, dietary preference (Veg, Non-Veg, Vegan), and sorting by popularity or price. Filtered results must update without a page reload. Each food card shows an image, name, description, price, and an 'Add to Cart' button.",
+      "reqIds": [
+        "REQ-14"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-the-food-item-detail-page-showing-a-food-image-item-name-detailed-description-price-dietary-badge-veg-non-veg-vegan-a-quantity-input-customization-options-e-g-spice-level-size-portion-if-applicable-and-an-add-to-cart-button-that-updates-the-cart-counter-and-persists-cart-data-to-localstorage",
+      "title": "Build the Food Item Detail Page showing: a food image, item name, detailed description, price, dietary badge (Veg/Non-Veg/Vegan), a quantity input, customization options (e.g., spice level, size/portion if applicable), and an 'Add to Cart' button that updates the cart counter and persists cart data to localStorage.",
+      "reqIds": [
+        "REQ-15"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-the-cart-page-that-lists-all-cart-items-image-name-customizations-unit-price-allows-quantity-increment-decrement-and-removal-per-item-and-displays-a-real-time-order-summary-with-subtotal-delivery-fee-any-discounts-and-total-price-cart-state-must-be-read-from-and-written-to-localstorage-include-a-proceed-to-checkout-button",
+      "title": "Build the Cart Page that lists all cart items (image, name, customizations, unit price), allows quantity increment/decrement and removal per item, and displays a real-time order summary with subtotal, delivery fee, any discounts, and total price. Cart state must be read from and written to localStorage. Include a 'Proceed to Checkout' button.",
+      "reqIds": [
+        "REQ-16"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-the-about-page-describing-the-quickbite-brand-story-mission-fast-and-fresh-delivery-values-quality-speed-convenience-and-a-team-highlights-section",
+      "title": "Build the About Page describing the QuickBite brand story, mission (fast and fresh delivery), values (quality, speed, convenience), and a team/highlights section.",
+      "reqIds": [
+        "REQ-17"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-build-the-contact-page-with-a-contact-form-containing-name-email-subject-and-message-fields-implement-client-side-validation-all-fields-required-valid-email-format-enforced-and-display-a-success-error-feedback-message-on-submission-also-display-contact-info-such-as-address-phone-and-email",
+      "title": "Build the Contact Page with a contact form containing Name, Email, Subject, and Message fields. Implement client-side validation (all fields required, valid email format enforced) and display a success/error feedback message on submission. Also display contact info such as address, phone, and email.",
+      "reqIds": [
+        "REQ-18"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-implement-login-and-signup-modal-forms-ui-only-no-backend-authentication-login-modal-has-email-and-password-fields-signup-modal-has-name-email-password-and-confirm-password-fields-both-include-client-side-validation-and-a-toggle-to-switch-between-the-two-modals",
+      "title": "Implement Login and Signup modal forms (UI only, no backend authentication). Login modal has email and password fields. Signup modal has name, email, password, and confirm password fields. Both include client-side validation and a toggle to switch between the two modals.",
+      "reqIds": [
+        "REQ-19"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-add-a-site-footer-with-the-quickbite-logo-name-navigation-links-home-menu-about-contact-social-media-icons-instagram-facebook-twitter-youtube-a-brief-tagline-and-delivery-info-or-app-download-callout",
+      "title": "Add a site footer with the QuickBite logo/name, navigation links (Home, Menu, About, Contact), social media icons (Instagram, Facebook, Twitter, YouTube), a brief tagline, and delivery info or app download callout.",
+      "reqIds": [
+        "REQ-20"
+      ],
+      "version": 1
+    },
+    {
+      "id": "feature-render-all-generated-food-delivery-images-as-static-assets-from-frontend-public-assets-generated",
+      "title": "Render all generated food delivery images as static assets from frontend/public/assets/generated.",
+      "reqIds": [
+        "REQ-22"
+      ],
+      "version": 1
+    }
+  ],
+  "new_feature_requests": [
+    {
+      "id": "AR-11",
+      "summary": "Replace the backend Motoko actor to store food menu items with fields: id, name, description, price, category (cuisine type), dietaryType (Veg/NonVeg/Vegan), imageUrl, isAvailable, and rating. Provide CRUD operations and a query to filter items by category and dietary type.",
+      "reqIds": [
+        "REQ-21"
+      ],
+      "status": "pending"
+    }
+  ],
+  "gameProjectType": "none",
+  "projectName": "Royal Men's Wear",
+  "clarification_mode": "instant",
+  "clarification_rounds": 0
+}

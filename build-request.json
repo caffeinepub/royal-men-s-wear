@@ -1,0 +1,16 @@
+{
+  "kind": "build_request",
+  "title": "Confirm current state — no changes requested",
+  "projectName": "QuickBite",
+  "priority": "normal",
+  "requirements": [],
+  "constraints": [],
+  "nonGoals": [
+    "No changes to any existing features or pages",
+    "No new features to be added"
+  ],
+  "imageRequirements": {
+    "required": [],
+    "edits": []
+  }
+}
